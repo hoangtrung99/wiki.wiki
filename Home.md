@@ -1,9 +1,5 @@
 Welcome to the wiki!
 
-## Table of contents
-1. [React.](#react)
-2. Setup environment and deployment.
-
 # React
 
 ---
